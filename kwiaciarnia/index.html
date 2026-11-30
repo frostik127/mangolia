@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Magnolia Kwiaciarnia – autorskie bukiety, flower boxy i kompozycje okolicznościowe. Zamów kwiaty z odbiorem lub dostawą." />
+  <meta name="theme-color" content="#0d0b0a" />
+  <title>Magnolia Kwiaciarnia | Kwiaty, które mówią więcej</title>
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="luxe.css" />
+</head>
+<body>
+  <!-- LOADER -->
+  <div id="loader"><div><img src="assets/logo.png" alt="" /><p>Magnolia Kwiaciarnia</p></div></div>
+
+  <div class="announcement">Kwiaty tworzone z sercem · Zamówienia telefoniczne i indywidualne kompozycje · Szczecin</div>
+
+  <header class="header" id="top">
+    <a class="brand" href="#top" aria-label="Magnolia Kwiaciarnia – strona główna">
+      <img class="brand-logo" src="assets/logo.png" alt="Logo Magnolia Kwiaciarnia" />
+      <span>Magnolia<small>Kwiaciarnia</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Otwórz menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#top">Strona główna</a>
+      <a href="#oferta">Oferta</a>
+      <a href="#okazje">Okazje</a>
+      <a href="#o-nas">O nas</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="nav-cta" href="zamowienie.html">Zamów bukiet <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span> Pracownia florystyczna · Świeże kwiaty codziennie</p>
+        <h1>Kompozycje, które<br><em>zostają w pamięci na dłużej</em></h1>
+        <p class="hero-desc">
+          Tworzymy autorskie bukiety, flower boxy i kompozycje okolicznościowe z najświeższych kwiatów ciętych. Dostawa pod wskazany adres lub odbiór w pracowni.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#oferta">Zobacz ofertę <span>↗</span></a>
+          <a class="text-link" href="tel:+48600123456">Zadzwoń: +48 600 123 456</a>
+        </div>
+        <div class="hero-note">
+          <span class="note-icon">✿</span>
+          <span><strong>Każdy bukiet jest wyjątkowy</strong><small>Komponowany z dbałością o każdy detal</small></span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img src="assets/roze-okragle.jpg" alt="Okrągły bukiet czerwonych róż od Magnolia Kwiaciarnia" />
+        <div class="hero-stamp"><img src="assets/logo.png" alt="Magnolia Kwiaciarnia" /></div>
+        <div class="image-caption">Świeżość · Kolor · Emocje</div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true"><div><span>Magnolia Kwiaciarnia</span><span>Bukiety</span><span>Kompozycje w torebkach</span><span>Kwiaty na każdą okazję</span><span>Szczecin</span><span>Magnolia Kwiaciarnia</span><span>Bukiety</span><span>Kompozycje w torebkach</span><span>Kwiaty na każdą okazję</span><span>Szczecin</span><span>Magnolia Kwiaciarnia</span><span>Bukiety</span><span>Kompozycje w torebkach</span><span>Kwiaty na każdą okazję</span><span>Szczecin</span><span>Magnolia Kwiaciarnia</span><span>Bukiety</span><span>Kompozycje w torebkach</span><span>Kwiaty na każdą okazję</span><span>Szczecin</span></div></div>
+
+    <!-- PASEK ZALET -->
+    <section class="trust-strip">
+      <div><span>✿</span><p><strong>100% świeżych dostaw</strong><small>Starannie wyselekcjonowane</small></p></div>
+      <div><span>⌖</span><p><strong>Do 2h</strong><small>Dostawa lokalna</small></p></div>
+      <div><span>♡</span><p><strong>Własny bilecik</strong><small>Z Twoją dedykacją</small></p></div>
+    </section>
+
+    <!-- OFERTA -->
+    <section class="section products-section" id="oferta">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">Nasza oferta</p><h2>Wybierz coś <em>pięknego.</em></h2></div>
+        <p>Każdy bukiet układamy ręcznie tuż przed wysyłką lub odbiorem osobistym. Znajdź kwiaty, które najlepiej wyrażą Twoje uczucia.</p>
+      </div>
+
+      <div class="filter-bar reveal" role="tablist" aria-label="Filtruj kompozycje">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Wszystkie</button>
+        <button class="filter-btn" data-filter="roze" role="tab" aria-selected="false">Róże</button>
+        <button class="filter-btn" data-filter="sloneczniki" role="tab" aria-selected="false">Słoneczniki</button>
+        <button class="filter-btn" data-filter="specjalne" role="tab" aria-selected="false">Kompozycje specjalne</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+          <article class="product-card reveal" data-category="specjalne" data-name="Błękitna Torebka" data-price="165 zł">
+            <div class="product-image">
+              <img src="assets/torebka-niebieska.jpg" alt="Kompozycja w błękitnej torebce" loading="lazy" />
+              <span class="product-tag">Elegancki</span>
+            </div>
+            <div class="product-info">
+              <h3>Błękitna Torebka</h3>
+              <p>Kompozycje specjalne</p>
+              <div class="product-meta"><strong>165 zł</strong><span>✿</span></div>
+              <p>Nowoczesna kompozycja w stylowej torebce prezentowej — gotowa do wręczenia bez wazonu.</p>
+              <div class="product-actions">
+                <button class="order-btn select-bouquet" type="button">Zamów ten bukiet ↗</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="roze" data-name="Klasyczne Róże w Boxie" data-price="210 zł">
+            <div class="product-image">
+              <img src="assets/roze-okragle.jpg" alt="Róże w okrągłym pudełku" loading="lazy" />
+              <span class="product-tag">Bestseller</span>
+            </div>
+            <div class="product-info">
+              <h3>Klasyczne Róże w Boxie</h3>
+              <p>Róże</p>
+              <div class="product-meta"><strong>210 zł</strong><span>✿</span></div>
+              <p>Aksamitne róże ułożone w eleganckim, okrągłym pudełku na gąbce florystycznej.</p>
+              <div class="product-actions">
+                <button class="order-btn select-bouquet" type="button">Zamów ten bukiet ↗</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="sloneczniki" data-name="Złoty Blask" data-price="149 zł">
+            <div class="product-image">
+              <img src="assets/slonecznik-zblizenie.jpg" alt="Słoneczniki w bukiecie" loading="lazy" />
+              <span class="product-tag">Radosny</span>
+            </div>
+            <div class="product-info">
+              <h3>Złoty Blask</h3>
+              <p>Słoneczniki</p>
+              <div class="product-meta"><strong>149 zł</strong><span>✿</span></div>
+              <p>Radosny, pełen słońca bukiet ze słoneczników i sezonowej zieleni, idealny na poprawę nastroju.</p>
+              <div class="product-actions">
+                <button class="order-btn select-bouquet" type="button">Zamów ten bukiet ↗</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="specjalne" data-name="Czysta Elegancja" data-price="189 zł">
+            <div class="product-image">
+              <img src="assets/biale-kwiaty.jpg" alt="Bukiet z białych kwiatów" loading="lazy" />
+              <span class="product-tag">Premium</span>
+            </div>
+            <div class="product-info">
+              <h3>Czysta Elegancja</h3>
+              <p>Kompozycje specjalne</p>
+              <div class="product-meta"><strong>189 zł</strong><span>✿</span></div>
+              <p>Szlachetne białe kwiaty w harmonijnej oprawie — świetne na podziękowania, jubileusze i uroczystości.</p>
+              <div class="product-actions">
+                <button class="order-btn select-bouquet" type="button">Zamów ten bukiet ↗</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="roze" data-name="Namiętna Czerwień" data-price="175 zł">
+            <div class="product-image">
+              <img src="assets/roze-czerwony-papier.jpg" alt="Czerwone róże w czerwonym papierze" loading="lazy" />
+              <span class="product-tag">Klasyka</span>
+            </div>
+            <div class="product-info">
+              <h3>Namiętna Czerwień</h3>
+              <p>Róże</p>
+              <div class="product-meta"><strong>175 zł</strong><span>✿</span></div>
+              <p>Wyrazisty bukiet czerwonych róż otulony dekoracyjnym papierem — klasyczny gest uczuć.</p>
+              <div class="product-actions">
+                <button class="order-btn select-bouquet" type="button">Zamów ten bukiet ↗</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="sloneczniki" data-name="Słoneczny Kosz" data-price="195 zł">
+            <div class="product-image">
+              <img src="assets/slonecznik-kosz.jpg" alt="Słoneczniki w wiklinowym koszu" loading="lazy" />
+              <span class="product-tag">Prezentowy</span>
+            </div>
+            <div class="product-info">
+              <h3>Słoneczny Kosz</h3>
+              <p>Słoneczniki</p>
+              <div class="product-meta"><strong>195 zł</strong><span>✿</span></div>
+              <p>Bogata kompozycja w koszu pełna ciepłych barw — doskonały prezent rodzinny lub firmowy.</p>
+              <div class="product-actions">
+                <button class="order-btn select-bouquet" type="button">Zamów ten bukiet ↗</button>
+              </div>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <!-- OKAZJE -->
+    <section class="occasion-section" id="okazje">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">Powód do radości</p><h2>Na każdą <em>okazję.</em></h2></div>
+        <p>Nie potrzebujesz wielkiego powodu, by podarować komuś kwiaty. Czasem wystarczy zwykłe „pomyślałem o Tobie”.</p>
+      </div>
+      <div class="occasion-grid">
+        <a href="#oferta" class="occasion-card"><img src="assets/slonecznik-kosz.jpg" alt="Kwiaty na urodziny" loading="lazy" /><span>01</span><h3>Urodziny i imieniny</h3><small>Kolorowa niespodzianka</small></a>
+        <a href="#oferta" class="occasion-card"><img src="assets/roze-czerwony-papier.jpg" alt="Romantyczne róże" loading="lazy" /><span>02</span><h3>Miłość i rocznice</h3><small>Powiedz to kwiatami</small></a>
+        <a href="#oferta" class="occasion-card"><img src="assets/biale-kwiaty.jpg" alt="Białe kwiaty na uroczystości" loading="lazy" /><span>03</span><h3>Śluby i uroczystości</h3><small>Oprawa ważnych chwil</small></a>
+        <a href="#oferta" class="occasion-card"><img src="assets/torebka-niebieska.jpg" alt="Bukiet bez okazji" loading="lazy" /><span>04</span><h3>Bez okazji</h3><small>Bo piękne chwile są dziś</small></a>
+      </div>
+    </section>
+
+    <!-- O NAS -->
+    <section class="about-section section" id="o-nas">
+      <div class="about-image reveal">
+        <img src="assets/biale-kwiaty.jpg" alt="Biały bukiet z hortensji i chryzantem" />
+        <span class="about-seal">MADE<br>WITH<br>LOVE</span>
+      </div>
+      <div class="about-copy reveal">
+        <p class="eyebrow">O Magnolii</p>
+        <h2>Kwiaty to nasz<br><em>język miłości.</em></h2>
+        <p>W Kwiaciarni Magnolia wierzymy, że kwiaty potrafią wyrazić więcej niż słowa. Każde zamówienie traktujemy indywidualnie — dobieramy odpowiednie odcienie, faktury oraz dodatki dopasowane do okazji i charakteru odbiorcy.</p>
+        <ul class="feature-list">
+          <li>Kwiaty prosto od sprawdzonych dostawców</li>
+          <li>Bezpieczne pakowanie na czas transportu</li>
+          <li>Możliwość dołączenia bilecika z własnymi życzeniami</li>
+        </ul>
+        <a class="text-link" href="#kontakt">Skontaktuj się z nami <span>↗</span></a>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="gallery-section section" id="galeria">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">Florystyczne inspiracje</p><h2>Małe dzieła <em>natury.</em></h2></div>
+        <p>Kliknij dowolne zdjęcie, aby obejrzeć je w powiększeniu.</p>
+      </div>
+      <div class="gallery-grid">
+        <img src="assets/roze-okragle.jpg" alt="Klasyczne Róże w Boxie" loading="lazy" />
+        <img src="assets/galeria-biale-detal.jpg" alt="Białe hortensje i chryzantemy" loading="lazy" />
+        <img src="assets/slonecznik-kosz.jpg" alt="Słoneczny Kosz" loading="lazy" />
+        <img src="assets/galeria-roza-zblizenie.jpg" alt="Czerwona róża w zbliżeniu" loading="lazy" />
+        <img src="assets/biale-kwiaty.jpg" alt="Czysta Elegancja" loading="lazy" />
+        <img src="assets/galeria-slonecznik-detal.jpg" alt="Słoneczniki z czerwonymi owocami" loading="lazy" />
+        <img src="assets/torebka-niebieska.jpg" alt="Błękitna Torebka" loading="lazy" />
+        <img src="assets/galeria-roze-detal.jpg" alt="Aksamitne róże" loading="lazy" />
+        <img src="assets/roze-czerwony-papier.jpg" alt="Namiętna Czerwień" loading="lazy" />
+        <img src="assets/galeria-gerbera.jpg" alt="Biała gerbera i agapant" loading="lazy" />
+        <img src="assets/slonecznik-zblizenie.jpg" alt="Złoty Blask" loading="lazy" />
+        <img src="assets/galeria-astry.jpg" alt="Astry i gipsówka w torebce" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- BANER -->
+    <section class="quote-banner">
+      <p class="eyebrow">Tworzone specjalnie dla Ciebie</p>
+      <h2>Masz własny pomysł na bukiet?</h2>
+      <p>Opowiedz nam o nim. Przygotujemy kompozycję dopasowaną do okazji, osoby i Twojego budżetu.</p>
+      <a href="#kontakt" class="button button-light">Porozmawiajmy <span>↗</span></a>
+    </section>
+
+    <!-- KONTAKT -->
+    <section class="contact-section" id="kontakt">
+      <div class="contact-info reveal">
+        <p class="eyebrow">Jesteśmy tu dla Ciebie</p>
+        <h2>Stwórzmy coś<br><em>pięknego.</em></h2>
+        <p>Zadzwoń, napisz lub odwiedź nas w kwiaciarni. Chętnie doradzimy i przygotujemy kompozycję według Twoich wskazówek.</p>
+        <div class="contact-detail"><span>Adres kwiaciarni</span><p>ul. Przykładowa 12, 70-000 Szczecin</p></div>
+        <div class="contact-detail"><span>Telefon</span><a href="tel:+48600123456">+48 600 123 456</a></div>
+        <div class="contact-detail"><span>E-mail</span><a href="mailto:kontakt@kwiaciarnia-magnolia.pl">kontakt@kwiaciarnia-magnolia.pl</a></div>
+        <div class="contact-detail"><span>Godziny otwarcia</span><p>Pon–Sob 8:00–20:00 · Niedz 10:00–16:00</p></div>
+      </div>
+
+      <aside class="order-teaser reveal">
+        <h3>Jak zamówić bukiet?</h3>
+        <p>Najpierw skontaktuj się z nami i ustal szczegóły zamówienia, a dopiero potem opłać je BLIK-iem lub przelewem. Wszystkie dane do płatności znajdziesz na osobnej stronie.</p>
+        <a class="button button-dark" href="zamowienie.html">Zamówienia i płatności <span>↗</span></a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <a class="brand" href="#top"><img class="brand-logo" src="assets/logo.png" alt="Logo Magnolia Kwiaciarnia" /><span>Magnolia<small>Kwiaciarnia</small></span></a>
+      <p>Kwiaty, które pomagają wyrazić to, co ważne.</p>
+      <p>ul. Przykładowa 12, 70-000 Szczecin</p>
+      <a href="tel:+48600123456">+48 600 123 456</a>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Magnolia Kwiaciarnia. Wszelkie prawa zastrzeżone.</span>
+      <a href="#top">Wróć na górę ↑</a>
+    </div>
+  </footer>
+
+  <a class="floating-call" href="tel:+48600123456" aria-label="Zadzwoń do kwiaciarni">☎</a>
+  <button class="back-top" id="backTop" aria-label="Wróć na górę">↑</button>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Zamknij podgląd">×</button>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="luxe.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Jak zamówić bukiet w Magnolia Kwiaciarnia: najpierw kontakt ze sprzedawcą, potem płatność BLIK-iem lub przelewem. Adres i dane do płatności." />
+  <meta name="theme-color" content="#0d0b0a" />
+  <title>Zamówienia i płatności | Magnolia Kwiaciarnia</title>
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="luxe.css" />
+</head>
+<body>
+  <div class="announcement">Kwiaty tworzone z sercem · Zamówienia telefoniczne i indywidualne kompozycje · Szczecin</div>
+
+  <header class="header" id="top">
+    <a class="brand" href="index.html" aria-label="Magnolia Kwiaciarnia – strona główna">
+      <img class="brand-logo" src="assets/logo.png" alt="Logo Magnolia Kwiaciarnia" />
+      <span>Magnolia<small>Kwiaciarnia</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Otwórz menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="index.html">Strona główna</a>
+      <a href="index.html#oferta">Oferta</a>
+      <a href="index.html#okazje">Okazje</a>
+      <a href="index.html#o-nas">O nas</a>
+      <a href="index.html#galeria">Galeria</a>
+      <a href="index.html#kontakt">Kontakt</a>
+      <a class="nav-cta" href="zamowienie.html">Zamów bukiet <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="order-hero">
+      <p class="eyebrow">Zamówienia i płatności</p>
+      <h1>Jak zamówić <em>bukiet.</em></h1>
+      <p class="order-lead">Każdy bukiet układamy na zamówienie, dlatego najpierw ustalamy szczegóły, a dopiero potem przyjmujemy płatność.</p>
+    </section>
+
+    <section class="order-body">
+      <div class="notice reveal" role="note">
+        <strong>Ważne</strong>
+        <p>Najpierw skontaktuj się ze sprzedawcą, a dopiero potem zapłać. Nie wysyłaj pieniędzy przed potwierdzeniem zamówienia, ceny i terminu.</p>
+      </div>
+
+      <div class="picked reveal" id="pickedBouquet" hidden>
+        <span>Wybrana kompozycja</span>
+        <p><strong id="pickedName"></strong> <em id="pickedPrice"></em></p>
+        <small>Podaj tę nazwę sprzedawcy podczas rozmowy.</small>
+      </div>
+
+      <ol class="steps">
+        <li class="reveal">
+          <h3>Skontaktuj się ze sprzedawcą</h3>
+          <p>Zadzwoń, napisz lub przyjdź do kwiaciarni. Powiedz, jaki bukiet Cię interesuje, na kiedy go potrzebujesz i czy ma być odbiór czy dostawa.</p>
+          <p class="step-links"><a href="tel:+48600123456">+48 600 123 456</a> <a href="mailto:kontakt@kwiaciarnia-magnolia.pl">kontakt@kwiaciarnia-magnolia.pl</a></p>
+        </li>
+        <li class="reveal">
+          <h3>Potwierdź zamówienie</h3>
+          <p>Sprzedawca potwierdzi dostępność kwiatów, końcową cenę (razem z ewentualną dostawą) oraz termin. Możesz też dodać treść bilecika.</p>
+        </li>
+        <li class="reveal">
+          <h3>Zapłać</h3>
+          <p>Po potwierdzeniu opłać zamówienie BLIK-iem na telefon lub zwykłym przelewem. Dane znajdziesz poniżej. Zamówienie ruszy do realizacji po zaksięgowaniu wpłaty.</p>
+        </li>
+        <li class="reveal">
+          <h3>Odbierz lub czekaj na dostawę</h3>
+          <p>Bukiet przygotujemy tuż przed odbiorem lub wysyłką, żeby kwiaty były jak najświeższe.</p>
+        </li>
+      </ol>
+
+      <h2 class="pay-title reveal">Dane do <em>płatności.</em></h2>
+
+      <div class="pay-grid">
+        <article class="pay-card reveal">
+          <h3>BLIK na telefon</h3>
+          <p class="pay-big">600 123 456</p>
+          <button class="copy-btn" type="button" data-copy="600123456">Kopiuj numer</button>
+          <p class="pay-hint">W aplikacji banku wybierz „Przelew na telefon BLIK” i wpisz powyższy numer.</p>
+        </article>
+
+        <article class="pay-card reveal">
+          <h3>Przelew bankowy</h3>
+          <dl class="pay-data">
+            <dt>Odbiorca</dt><dd>Magnolia Kwiaciarnia, ul. Przykładowa 12, 70-000 Szczecin</dd>
+            <dt>Bank 1 · konto główne</dt>
+            <dd><span class="iban">PL 00 0000 0000 0000 0000 0000 0000</span> <button class="copy-btn" type="button" data-copy="PL00000000000000000000000000">Kopiuj</button></dd>
+            <dt>Bank 2 · konto dodatkowe</dt>
+            <dd><span class="iban">PL 00 1111 1111 1111 1111 1111 1111</span> <button class="copy-btn" type="button" data-copy="PL00111111111111111111111111">Kopiuj</button></dd>
+            <dt>Tytuł przelewu</dt>
+            <dd><span class="pay-ref">Magnolia – imię i nazwisko, nazwa bukietu</span></dd>
+          </dl>
+        </article>
+      </div>
+
+      <div class="shop-address reveal">
+        <div>
+          <span>Adres kwiaciarni</span>
+          <p class="addr">Magnolia Kwiaciarnia<br>ul. Przykładowa 12<br>70-000 Szczecin</p>
+        </div>
+        <div>
+          <span>Godziny otwarcia</span>
+          <p class="addr">Pon–Sob 8:00–20:00<br>Niedz 10:00–16:00</p>
+        </div>
+        <div>
+          <span>Kontakt</span>
+          <p class="addr"><a href="tel:+48600123456">+48 600 123 456</a><br><a href="mailto:kontakt@kwiaciarnia-magnolia.pl">kontakt@kwiaciarnia-magnolia.pl</a></p>
+        </div>
+      </div>
+
+      <div class="order-actions reveal">
+        <a class="button button-dark" href="tel:+48600123456">Zadzwoń do sprzedawcy <span>☎</span></a>
+        <a class="button button-light" href="index.html#oferta">Wróć do oferty <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <a class="brand" href="index.html"><img class="brand-logo" src="assets/logo.png" alt="Logo Magnolia Kwiaciarnia" /><span>Magnolia<small>Kwiaciarnia</small></span></a>
+      <p>ul. Przykładowa 12, 70-000 Szczecin</p>
+      <a href="tel:+48600123456">+48 600 123 456</a>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Magnolia Kwiaciarnia. Wszelkie prawa zastrzeżone.</span>
+      <a href="#top">Wróć na górę ↑</a>
+    </div>
+  </footer>
+
+  <a class="floating-call" href="tel:+48600123456" aria-label="Zadzwoń do kwiaciarni">☎</a>
+  <button class="back-top" id="backTop" aria-label="Wróć na górę">↑</button>
+
+  <script src="script.js"></script>
+  <script src="luxe.js"></script>
+</body>
+</html>
